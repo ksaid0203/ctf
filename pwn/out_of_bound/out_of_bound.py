@@ -2,7 +2,7 @@
 
 from pwn import *
 context.log_level = 'debug'
-p = remote("host3.dreamhack.games", 10817)
+p = remote("host3.dreamhack.games", 24570)
 #p = process("./out_of_bound")
 
 p.recvuntil('Admin name: ')
